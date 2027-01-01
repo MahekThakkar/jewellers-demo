@@ -1,0 +1,84 @@
+:root{--em:#650020;--gold:#C6A15B;--ivory:#FAF8F2;--beige:#EAE2D3;--ink:#252525}
+html{scroll-behavior:smooth}section,header{scroll-margin-top:72px}
+body{font-family:Jost,sans-serif;font-weight:300;background:var(--ivory);color:var(--ink);overflow-x:hidden}
+h1,h2,h3,.brand{font-family:'Cormorant Garamond',serif;font-weight:500}
+h1{font-size:clamp(2.8rem,8vw,6.5rem);line-height:1;max-width:11ch}
+h2{font-size:clamp(2rem,4.5vw,3.5rem);margin-bottom:1.5rem}
+section{padding:clamp(4rem,9vw,8rem) 0}
+.announce{background:var(--em);color:var(--beige);text-align:center;font-size:.85rem;padding:.4rem 1rem}
+.navbar{background:var(--ivory);border-bottom:1px solid var(--gold)}
+.brand{font-size:1.7rem;color:inherit;text-decoration:none}
+.nav-link.active{border-bottom:1px solid var(--gold)}
+.btn{border-radius:0;padding:.75rem 1.5rem;border:1px solid var(--gold)}
+.btn-gold{background:var(--gold);color:var(--ink)}.btn-line{color:inherit}
+.btn:hover{background:var(--ivory);color:var(--em);border-color:var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.photo{position:relative;overflow:hidden;background:linear-gradient(140deg,#7a233f,#2d000e)}
+.photo>img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.hero,.bridal{min-height:calc(100svh - 110px);display:flex;align-items:flex-end;padding:5rem 0;color:var(--ivory)}
+.hero>img,.bridal>img{position:absolute;inset:0}
+.hero::after,.bridal::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#1c0309e0,#1c030920)}
+.hero .container,.bridal .container{position:relative;z-index:1}
+.hero>img{animation:zoom 12s ease-out both}.hero .container>*{animation:rise 1s both}.hero p{animation-delay:.25s}.hero .btn{animation-delay:.45s}
+@keyframes zoom{from{transform:scale(1.12)}}@keyframes rise{from{opacity:0;translate:0 24px}}
+.reveal{opacity:0;translate:0 24px;transition:.8s}.reveal.in{opacity:1;translate:0}
+.trust{padding:2rem 0;border-bottom:1px solid var(--gold);font-family:'Cormorant Garamond',serif;font-size:1.3rem}
+.trust i{display:block;color:var(--gold);font-style:normal}
+.dark{background:var(--em);color:var(--ivory)}.beige{background:var(--beige)}
+.rate{border:1px solid var(--gold);padding:1.5rem;height:100%}.rate b{display:block;font:600 2.2rem 'Cormorant Garamond',serif}
+.up{color:#9fe0b0}.down{color:#ffb4a8}
+.tall{aspect-ratio:4/5}
+.editorial{display:grid;grid-template-columns:repeat(12,1fr);gap:1rem}
+.tile{grid-column:span 5;min-height:380px;color:var(--ivory)}.tile:nth-child(4n+1),.tile:nth-child(4n){grid-column:span 7}
+.tile>img{position:absolute;inset:0}
+.tile div{position:absolute;inset:auto 0 0;padding:1.5rem;background:linear-gradient(transparent,#1c0309ee)}
+.tile a{color:var(--gold)}.photo:hover>img{transform:scale(1.06)}
+.square{aspect-ratio:1}
+.why{border-top:1px solid var(--gold);padding-top:1rem}
+iframe{width:100%;height:100%;min-height:380px;border:1px solid var(--gold)}
+.narrow{max-width:760px}
+footer{padding:4rem 0 6rem;border-top:3px solid var(--gold)}footer a{display:block;color:inherit;margin-bottom:.4rem}
+.float,.top{position:fixed;bottom:1rem;z-index:1040;text-decoration:none;background:var(--em);color:var(--ivory);border:1px solid var(--gold);padding:.75rem 1.1rem}
+.float{right:1rem}.top{left:1rem;display:none}.top.show{display:block}
+@media(max-width:767px){.tile,.tile:nth-child(n){grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;translate:0}}
+/* richer theme: colours live in :root */
+.hero{position:relative;gap:2rem;align-items:center;justify-content:center;flex-wrap:wrap;background:radial-gradient(circle at 75% 45%,#7a233f,var(--em) 40%,#2d000e)}
+.hero .container{width:auto;max-width:640px;margin:0}
+.hero h1{background:linear-gradient(100deg,#f7e7bd 20%,var(--gold) 40%,#fff6d8 50%,var(--gold) 60%,#f7e7bd 80%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.1em}
+.hero .container>h1{animation:rise 1s both,shine 7s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+.arch{width:min(400px,80vw);aspect-ratio:3/4;border-radius:999px 999px 0 0;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:12px;box-shadow:0 0 90px #c6a15b55}
+.photo{background:repeating-radial-gradient(circle at 50% 38%,#0000 0 22px,#c6a15b30 23px 24px),linear-gradient(140deg,#7a233f,#2d000e)}
+.marquee{overflow:hidden;white-space:nowrap;background:linear-gradient(90deg,#a9813f,#ecd59a,#a9813f);color:var(--em);padding:.8rem 0;font:600 1.4rem 'Cormorant Garamond',serif}
+.marquee div{display:inline-block;animation:slide 30s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+main h2{text-align:center}main h2::after{content:"◆";display:block;font-size:.9rem;color:var(--gold);margin-top:.5rem;text-shadow:-2rem 0 var(--gold),2rem 0 var(--gold)}
+.tile,.square{border-radius:180px 180px 0 0;border:1px solid var(--gold)}
+#products .col-sm-6{text-align:center}
+.btn-gold{background:linear-gradient(110deg,#b8903f,#f0d99c 50%,#b8903f);background-size:200% 100%;transition:.4s}
+.btn-gold:hover{background:linear-gradient(110deg,#b8903f,#f0d99c 50%,#b8903f);background-position:100% 0;box-shadow:0 6px 24px #c6a15b77}
+.rate{background:linear-gradient(160deg,#ffffff14,#0000);border-top:4px solid var(--gold)}
+.hero::after{display:none}.arch>img{animation:zoom 12s ease-out both}
+
+/* logo theme and effects */
+.navbar{background:var(--em);color:var(--ivory)}
+.navbar .brand img{height:64px}footer .brand img{height:120px}
+#intro{position:fixed;inset:0;z-index:2000;background:var(--em);display:grid;place-items:center;pointer-events:none;animation:leave .7s 1.6s forwards}
+#intro img{width:220px;animation:pop 1.2s both}
+@keyframes leave{to{opacity:0;visibility:hidden}}@keyframes pop{from{opacity:0;scale:.7}}
+.spark{position:absolute;z-index:1;color:#f7e7bd;pointer-events:none;animation:twinkle 3s infinite;opacity:0}
+@keyframes twinkle{50%{opacity:1;scale:1.4;rotate:90deg}}
+.arch{animation:float 6s ease-in-out infinite}@keyframes float{50%{translate:0 -14px}}
+.tile,.square{transition:transform .25s,box-shadow .25s,opacity .8s,translate .8s}.tile:hover,.square:hover{box-shadow:0 18px 40px #0005}
+.photo::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(115deg,#0000 40%,#fff5 50%,#0000 60%) 200% 0/250% 100% no-repeat}
+.photo:hover::before{background-position:-100% 0;transition:background-position .9s}
+#progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--gold);transform-origin:left;transform:scaleX(0);z-index:1500}
+@media(prefers-reduced-motion:reduce){#intro,.spark{display:none}}
+.trust svg,.why>svg{display:block;margin:0 auto .5rem;font-size:1.8rem;color:var(--gold)}.why{text-align:center}
+/* golden gem background */
+.bgv,.gems{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.hero::after{display:block;background:linear-gradient(90deg,#2a000ee6,#65002066 55%,#0004)}
+.hero>.container,.hero>.arch{z-index:1}
+.dark{position:relative;background:radial-gradient(circle at 80% 10%,#65002099,#0000 60%),#160b04}
+.dark>.container{position:relative;z-index:1}

@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en-IN">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dilip Jewellers Nagpur | Gold, Diamond &amp; Bridal Jewellery</title>
+    <meta name="description"
+        content="Dilip Jewellers, Hansapuri, Nagpur: gold, diamond, bridal and silver jewellery. Check today’s metal rates and book a showroom visit.">
+    <meta property="og:title" content="Dilip Jewellers">
+    <meta property="og:description" content="Jewellery that tells your story.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/hero.jpg">
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"JewelryStore","name":"Dilip Jewellers","telephone":"+919579099980","address":{"@type":"PostalAddress","streetAddress":"Old Bhandara Road, Hansapuri","addressLocality":"Nagpur","addressRegion":"Maharashtra","postalCode":"440018","addressCountry":"IN"},"openingHours":"Mo-Su 11:00-20:30","sameAs":["https://www.instagram.com/dilipjewellersnagpur/"]}</script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/effects3d.css" rel="stylesheet">
+    <link href="assets/css/cinema.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="intro" aria-hidden="true"><img src="assets/images/logo.jpg" alt=""></div>
+    <div id="progress"></div>
+    <div class="announce">Private bridal consultations available by appointment</div>
+    <nav data-bs-theme="dark" class="navbar navbar-expand-xl sticky-top" aria-label="Main">
+        <div class="container">
+            <a class="brand" href="#home"><img src="assets/images/logo.png" alt=""><span>Dilip Jewellers<small>Since
+                        1953</small></span></a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu"
+                aria-expanded="false" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav mx-auto">
+                    <li><a class="nav-link" href="#home">Home</a></li>
+                    <li><a class="nav-link" href="#story">Our Story</a></li>
+                    <li><a class="nav-link" href="#collections">Collections</a></li>
+                    <li><a class="nav-link" href="#silver">Silver</a></li>
+                    <li><a class="nav-link" href="#rates">Gold Rates</a></li>
+                    <li><a class="nav-link" href="#reviews">Reviews</a></li>
+                    <li><a class="nav-link" href="#visit">Visit Us</a></li>
+                </ul>
+                <a class="btn btn-gold" href="#appointment"><i class="fa-solid fa-calendar-check"
+                        aria-hidden="true"></i> Book an Appointment</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header id="home" class="hero">
+            <video class="bgv" autoplay muted loop playsinline preload="metadata" poster="assets/images/poster.jpg"
+                aria-hidden="true">
+                <source src="assets/video/bg.mp4" type="video/mp4">
+            </video>
+            <div class="container">
+                <h1>Jewellery That Tells Your Story.</h1>
+                <p>Careful craftsmanship, quiet elegance and designs made to be handed down.</p>
+                <a class="btn btn-gold me-2 mb-2" href="#collections">Explore Our Collections</a><a
+                    class="btn btn-line mb-2" href="#visit">Visit Our Showroom</a>
+            </div>
+            <div class="arch photo"><img src="assets/images/hero.jpg" alt="Illustration of a gold necklace and jhumkas">
+            </div>
+        </header>
+        <div class="marquee" aria-hidden="true">
+            <div><span>Gold ✦ Diamond ✦ Bridal ✦ Silver ✦ Traditional ✦ Contemporary ✦ </span><span>Gold ✦ Diamond ✦
+                    Bridal ✦ Silver ✦ Traditional ✦ Contemporary ✦ </span><span>Gold ✦ Diamond ✦ Bridal ✦ Silver ✦
+                    Traditional ✦ Contemporary ✦ </span><span>Gold ✦ Diamond ✦ Bridal ✦ Silver ✦ Traditional ✦
+                    Contemporary ✦ </span></div>
+        </div>
+
+        <section class="trust">
+            <div class="container row mx-auto text-center g-3">
+                <div class="col-6 col-md-3"><i class="fa-solid fa-certificate" aria-hidden="true"></i>Certified Purity
+                </div>
+                <div class="col-6 col-md-3"><i class="fa-solid fa-hammer" aria-hidden="true"></i>Exquisite Craftsmanship
+                </div>
+                <div class="col-6 col-md-3"><i class="fa-solid fa-infinity" aria-hidden="true"></i>Timeless Designs
+                </div>
+                <div class="col-6 col-md-3"><i class="fa-solid fa-handshake" aria-hidden="true"></i>Trusted Service
+                </div>
+            </div>
+        </section>
+
+        <section id="rates" class="dark">
+            <div class="container">
+                <h2>Today’s Metal Rates</h2>
+                <p id="rateStatus" role="status">Loading rates…</p>
+                <div class="row g-3" id="rateCards"></div>
+                <button class="btn btn-line mt-4" id="refresh"><i class="fa-solid fa-rotate" aria-hidden="true"></i>
+                    Refresh rates</button>
+                <p class="small mt-3">Indicative international spot prices converted to rupees. They exclude import
+                    duty, GST and making charges, so showroom prices will be higher and also vary with purity. Please
+                    confirm the day’s rate with us.</p>
+            </div>
+        </section>
+
+        <section class="bridal photo"><img loading="lazy" src="assets/images/bridal.jpg"
+                alt="Illustration of a layered bridal necklace and jhumkas">
+            <div class="container">
+                <h2>Every Bride Deserves Something Extraordinary.</h2>
+                <p>For the day you will remember in every detail.</p><a class="btn btn-gold wa"
+                    data-msg="Hello, I would like to explore your bridal jewellery.">Explore Bridal Jewellery</a>
+            </div>
+        </section>
+
+        <section id="collections" class="beige">
+            <div class="container">
+                <h2>Explore Our Collections</h2>
+                <div class="editorial" id="collectionGrid"></div>
+            </div>
+        </section>
+        <section id="featured">
+            <div class="container">
+                <h2>Featured Pieces</h2>
+                <div class="row g-4" id="products"></div>
+            </div>
+        </section>
+
+        <section id="silver">
+            <div class="container">
+                <h2>Silver Bottles, Utensils and Ornaments</h2>
+                <p>Choose a piece, or drag to turn it. These are computer-drawn illustrations.</p>
+                <div id="silverStage" role="img" aria-label="Rotating 3D illustration of the selected silver piece">
+                </div>
+                <div id="silverTabs"></div>
+            </div>
+        </section>
+
+        <section id="why" class="beige">
+            <div class="container">
+                <h2>Why Choose Us</h2>
+                <div class="row g-4">
+                    <div class="col-md-4 why"><i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                        <h3>Certified purity</h3>
+                        <p>Ask to see the hallmark and diamond certificate for your piece.</p>
+                    </div>
+                    <div class="col-md-4 why"><i class="fa-solid fa-hammer" aria-hidden="true"></i>
+                        <h3>Exceptional craftsmanship</h3>
+                        <p>Settings and finishes checked with care.</p>
+                    </div>
+                    <div class="col-md-4 why"><i class="fa-solid fa-indian-rupee-sign" aria-hidden="true"></i>
+                        <h3>Transparent pricing</h3>
+                        <p>Metal value, making charges and tax explained clearly.</p>
+                    </div>
+                    <div class="col-md-4 why"><i class="fa-solid fa-gem" aria-hidden="true"></i>
+                        <h3>Exclusive designs</h3>
+                        <p>Traditional and contemporary pieces chosen for character.</p>
+                    </div>
+                    <div class="col-md-4 why"><i class="fa-solid fa-handshake" aria-hidden="true"></i>
+                        <h3>Personal service</h3>
+                        <p>Unhurried guidance for every occasion and budget.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="story">
+            <div class="container row mx-auto align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="photo tall"><img loading="lazy" src="assets/images/craft.jpg"
+                            alt="Illustration of a ring and bangles"></div>
+                </div>
+                <div class="col-lg-6" id="craft">
+                    <h2>A Legacy of Trust. A Passion for Perfection.</h2>
+                    <p>Serving since 1953. We choose every piece for the quality of its metal, the care in its making
+                        and the joy it will give. Our team takes the time to help you find what suits you.</p><a
+                        class="btn btn-gold" href="#why">Discover Our Craftsmanship</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews">
+            <div class="container text-center">
+                <h2>From Our Customers</h2>
+                <div id="reviewBox"></div><a class="btn btn-gold mt-3" data-link="google" target="_blank"
+                    rel="noopener"><i class="fa-brands fa-google" aria-hidden="true"></i> Read our Google reviews</a>
+            </div>
+        </section>
+
+        <section id="gallery" class="beige">
+            <div class="container">
+                <h2>On Instagram</h2>
+                <div class="row g-2" id="galleryGrid"></div><a class="btn btn-gold mt-4" data-link="instagram"
+                    target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Follow Us
+                    on Instagram</a>
+            </div>
+        </section>
+
+        <section id="visit">
+            <div class="container row mx-auto g-5">
+                <div class="col-lg-5">
+                    <h2>Visit Our Showroom</h2>
+                    <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> <span data-biz="address"></span></p>
+                    <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <span data-biz="phone"></span></p>
+                    <p><i class="fa-solid fa-clock" aria-hidden="true"></i> <span data-biz="hours"></span></p>
+                    <a class="btn btn-gold mb-2" id="directions" target="_blank" rel="noopener"><i
+                            class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i> Get Directions</a> <a
+                        class="btn btn-gold mb-2" id="call"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call
+                        Now</a> <a class="btn btn-gold mb-2 wa" data-msg="Hello, I plan to visit your showroom."><i
+                            class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+                </div>
+                <div class="col-lg-7"><iframe id="map" title="Showroom location map" loading="lazy"></iframe></div>
+            </div>
+        </section>
+
+        <section id="appointment" class="dark">
+            <div class="container narrow">
+                <h2>Book an Appointment</h2>
+                <form id="form" class="row g-3" novalidate>
+                    <label class="col-md-6">Name<input class="form-control" name="name" required minlength="2"></label>
+                    <label class="col-md-6">Mobile number<input class="form-control" name="mobile" type="tel" required
+                            pattern="(\+91)?[6-9][0-9]{9}"></label>
+                    <label class="col-md-6">Email<input class="form-control" name="email" type="email" required></label>
+                    <label class="col-md-6">Jewellery interest<select class="form-select" name="interest" required>
+                            <option value="">Choose one</option>
+                            <option>Gold</option>
+                            <option>Diamond</option>
+                            <option>Bridal</option>
+                            <option>Silver</option>
+                            <option>Traditional</option>
+                            <option>Contemporary</option>
+                        </select></label>
+                    <label class="col-12">Preferred visit date<input class="form-control" name="date" type="date"
+                            required></label>
+                    <label class="col-12">Message<textarea class="form-control" name="message"
+                            rows="3"></textarea></label>
+                    <div class="col-12"><button class="btn btn-gold"><i class="fa-brands fa-whatsapp"
+                                aria-hidden="true"></i> Send on WhatsApp</button>
+                        <p id="done" class="mt-3" role="status"></p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="dark">
+        <div class="container row mx-auto g-4">
+            <div class="col-md-4"><a class="brand" href="#home"><img src="assets/images/logo.png" alt=""><span>Dilip
+                        Jewellers<small>Since 1953</small></span></a>
+                <p>Jewellery for life’s most meaningful moments.</p>
+            </div>
+            <div class="col-6 col-md-2"><a href="#story">Our Story</a><a href="#rates">Gold Rates</a><a
+                    href="#reviews">Reviews</a><a href="#visit">Visit Us</a></div>
+            <div class="col-6 col-md-3"><a href="#collections">Gold &amp; Diamond</a><a href="#collections">Bridal &amp;
+                    Silver</a><a href="#collections">Traditional &amp; Contemporary</a></div>
+            <div class="col-md-3">
+                <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> <span data-biz="address"></span></p>
+                <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <span data-biz="phone"></span></p><a
+                    data-link="instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"
+                        aria-hidden="true"></i> Instagram</a><a data-link="facebook" target="_blank" rel="noopener"><i
+                        class="fa-brands fa-facebook" aria-hidden="true"></i> Facebook</a>
+            </div>
+            <p class="small">Jewellery images are illustrations for demonstration only.<br>© <span id="year"></span>
+                <span data-biz="name"></span></p>
+        </div>
+    </footer>
+    <a class="float wa" data-msg="Hello, I have an enquiry."><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        WhatsApp</a><a class="top" href="#home" aria-label="Back to top"><i class="fa-solid fa-arrow-up"
+            aria-hidden="true"></i></a>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/effects3d.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="assets/js/silver.js"></script>
+    <script src="assets/js/hero3d.js"></script>
+    <script src="assets/js/featured3d.js"></script>
+    <script src="assets/js/bride.js"></script>
+</body>
+
+</html>
